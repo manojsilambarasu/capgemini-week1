@@ -1,0 +1,21 @@
+﻿Environment Check — Actual Command Output
+Timestamp: 2026-12-27 22:36:22 +05:30
+
+=== Python (py --version) ===
+Python 3.14.0
+Path: -V:3.14[-64] *   C:\Users\manoj\AppData\Local\Python\pythoncore-3.14-64\python.exe
+
+=== pip (py -m pip --version) ===
+pip 25.2 from C:\Users\manoj\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pip (python 3.14)
+
+=== Git (git --version) ===
+git version 2.53.0.windows.1
+Path: C:\Program Files\Git\cmd\git.exe
+
+=== VS Code (code --version) ===
+1.151.1
+5333c1dd678257d8b3d71cbd683e0923ad2d3d0d
+x64
+Path: C:\Users\manoj\AppData\Local\Programs\Microsoft VS Code\bin\code.cmd
+
+Note: On this Windows PC, plain 'python' resolves to the Microsoft Store alias, so 'py' is used.

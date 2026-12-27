@@ -1,0 +1,136 @@
+﻿Challenge 84 (capgemini-week1) — Actual Test Run Log
+Run timestamp: 2026-12-27 22:35:34 +05:30
+
+--- TEST: day3_variables_io.py (valid: Manoj, Chennai, 45, 5.5, yes) ---
+=== Day 3: Variables, Data Types & Input/Output (Developer Profile Demo) ===
+Enter your name: Enter your city: Daily coding practice goal in minutes (1-600): Days per week you will practise (0.5-7): Is Git installed on your computer? (yes/no): 
+--- Practice Plan Summary ---
+Name           : Manoj (type: str)
+City           : Chennai (type: str)
+Daily Goal     : 45 min (type: int)
+Days / Week    : 5.5 (type: float)
+Git Installed  : True (type: bool)
+Weekly Total   : 247.5 min (4.12 hrs)
+Exit code: 0
+
+--- TEST: day3_variables_io.py (invalid: empty name) ---
+=== Day 3: Variables, Data Types & Input/Output (Developer Profile Demo) ===
+Enter your name: Invalid input: name cannot be empty.
+Exit code: 0
+
+--- TEST: day3_variables_io.py (invalid: minutes > 600) ---
+=== Day 3: Variables, Data Types & Input/Output (Developer Profile Demo) ===
+Enter your name: Enter your city: Daily coding practice goal in minutes (1-600): Invalid input: minutes must be between 1 and 600.
+Exit code: 0
+
+--- TEST: day3_variables_io.py (invalid: non-numeric days) ---
+=== Day 3: Variables, Data Types & Input/Output (Developer Profile Demo) ===
+Enter your name: Enter your city: Daily coding practice goal in minutes (1-600): Days per week you will practise (0.5-7): Invalid input: please enter a number for days per week.
+Exit code: 0
+
+--- TEST: day3_variables_io.py (invalid: git answer 'yep') ---
+=== Day 3: Variables, Data Types & Input/Output (Developer Profile Demo) ===
+Enter your name: Enter your city: Daily coding practice goal in minutes (1-600): Days per week you will practise (0.5-7): Is Git installed on your computer? (yes/no): Invalid input: please type 'yes' or 'no'.
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py (valid all 5: -7.5, 82, 5, 17, 8) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: 
+[Exercise 1] Positive, Negative, or Zero
+Enter any number: -7.5 is NEGATIVE.
+
+[Exercise 2] Grade Calculator
+Enter marks (0-100): Marks 82.0 -> Grade: B
+
+[Exercise 3] Factorial Calculator
+Enter a non-negative integer (0-20): 5! = 120
+
+[Exercise 4] Prime Number Checker
+Enter an integer: 17 IS a prime number.
+
+[Exercise 5] Fibonacci Sequence
+How many Fibonacci terms? (1-30): First 8 Fibonacci terms: 0, 1, 1, 2, 3, 5, 8, 13
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py (invalid menu choice: z) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: Invalid choice: please enter 1, 2, 3, 4, 5, or a.
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py Ex1 (invalid: abc) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: 
+[Exercise 1] Positive, Negative, or Zero
+Enter any number: Invalid input: please enter a valid number.
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py Ex2 (invalid: 105) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: 
+[Exercise 2] Grade Calculator
+Enter marks (0-100): Invalid input: marks must be between 0 and 100.
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py Ex3 (invalid: -3) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: 
+[Exercise 3] Factorial Calculator
+Enter a non-negative integer (0-20): Invalid input: please enter a whole number between 0 and 20.
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py Ex4 (invalid: 4.2) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: 
+[Exercise 4] Prime Number Checker
+Enter an integer: Invalid input: please enter a whole number.
+Exit code: 0
+
+--- TEST: day4_conditionals_loops.py Ex5 (invalid: 0) ---
+=== Day 4: Five Conditional and Loop Exercises ===
+Choose an exercise (1-5), or 'a' to run all five:
+  1. Positive, Negative, or Zero
+  2. Grade Calculator
+  3. Factorial Calculator
+  4. Prime Number Checker
+  5. Fibonacci Sequence
+Your choice: 
+[Exercise 5] Fibonacci Sequence
+How many Fibonacci terms? (1-30): Invalid input: please enter a number between 1 and 30.
+Exit code: 0
+
